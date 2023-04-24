@@ -1,1 +1,3 @@
 Welcome to the Chatgpt-bot wiki!
+
+ChatGPT is an artificial intelligence tool that allows a user to generate original text. You can ask it questions, give it creative prompts, ...
